@@ -63,4 +63,5 @@ Instalador que reúne 19 skills de agentes de IA para produção de vídeo e mot
 | **IA** | Python, LLMs, RAG com LangChain, fine-tuning, tool calling, agentes de IA |
 | **Dados** | PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, bancos vetoriais para IA |
 | **Infra** | Docker, Kubernetes, Argo CD, GitHub Actions |
-| **Qualidade** | Vitest, Sentry, OpenTelemetry, Grafana |
+| **Qualidade** | Vitest, Cypress, Playwright |
+| **Observabilidade** | Sentry, OpenTelemetry, Grafana |
