@@ -18,7 +18,7 @@ O código destes é privado, mas dá para usar todos.
 | [**meucarro.app**](https://meucarro.app) | Controle de gastos e upgrades do carro, com valor estimado a partir da FIPE e anúncio de venda | Astro, React, React Native, Prisma, Three.js |
 | [**Gabis**](https://gabis.app) | Acompanhamento de séries, com sugestões do que assistir por IA | Astro, React, React Native, MongoDB, Redis |
 | [**Security Pass**](https://securitypass.com.br) | Cofre de senhas com 2FA e extensão para o Chrome | Astro, React, Prisma, MongoDB |
-| **Infradesk** | App de service desk, desenvolvido em equipe: chamados com kanban, aprovação de despesas, gestão de ativos e chat interno | React Native, Expo, TypeScript |
+| [**Infradesk**](https://infradesk.app) | App de service desk, desenvolvido em equipe: chamados com kanban, aprovação de despesas, gestão de ativos e chat interno | React Native, Expo, TypeScript |
 
 Apps para baixar:
 
