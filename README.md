@@ -57,7 +57,7 @@ Instalador que reúne 19 skills de agentes de IA para produção de vídeo e mot
 | Área | Ferramentas |
 | --- | --- |
 | **Stack principal** | **TypeScript**, no backend, na web e no mobile |
-| **Backend** | Node.js, NestJS, Express, Prisma, PHP com Laravel |
+| **Backend** | Node.js, NestJS, Express, Prisma, Python, PHP com Laravel e Lumen |
 | **Web** | React, Astro, Tailwind CSS, TanStack Query, Zustand |
 | **Mobile** | React Native, Expo, NativeWind |
 | **IA** | Python, LLMs, RAG com LangChain, fine-tuning, tool calling, agentes de IA |
