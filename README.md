@@ -61,7 +61,7 @@ Instalador que reúne 19 skills de agentes de IA para produção de vídeo e mot
 | **Web** | React, Astro, Tailwind CSS, TanStack Query, Zustand |
 | **Mobile** | React Native, Expo, NativeWind |
 | **IA** | Python, LLMs, RAG com LangChain, fine-tuning, tool calling, agentes de IA |
-| **Dados** | PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, bancos vetoriais para IA |
+| **Dados** | PostgreSQL, MySQL, Oracle, SQL Server, MongoDB, Redis, Qdrant, Chroma |
 | **Infra** | Docker, Kubernetes, Argo CD, GitHub Actions |
 | **Qualidade** | Jest, Vitest, Testing Library, Cypress, Playwright |
 | **Observabilidade** | Sentry, OpenTelemetry, Grafana |
