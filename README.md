@@ -2,7 +2,7 @@
 
 Engenheiro de software em Guararapes, SP. Crio produtos web e mobile de ponta a ponta, da API ao aplicativo, quase sempre com **TypeScript, Node.js, React e React Native**.
 
-Desenvolvo SaaS e aplicativos pela [MWPSoftware](https://mwps.com.br).
+Desenvolvo SaaS e aplicativos sou criador da [MWPSoftware](https://mwps.com.br).
 
 [Site](https://mwps.com.br) · [LinkedIn](https://www.linkedin.com/in/maicon-w-passos-044a91156/)
 
