@@ -16,19 +16,13 @@ O código destes é privado, mas dá para usar todos.
 | [**meucarro.app**](https://meucarro.app) | Controle de gastos e upgrades do carro, com valor estimado a partir da FIPE e anúncio de venda | Astro, React, React Native, Prisma, Three.js |
 | [**Gabis**](https://gabis.app) | Acompanhamento de séries, com sugestões do que assistir por IA | Astro, React, React Native, MongoDB, Redis |
 | [**Security Pass**](https://securitypass.com.br) | Cofre de senhas com 2FA e extensão para o Chrome | Astro, React, Prisma, MongoDB |
+| **Infradesk** | App de service desk, desenvolvido em equipe: chamados com kanban, aprovação de despesas, gestão de ativos e chat interno | React Native, Expo, TypeScript |
 
-Apps do Melhor Horário:
+Apps para baixar:
 
-- **Para quem agenda:** [Android](https://play.google.com/store/apps/details?id=app.melhorhorario.com) · [iOS](https://apps.apple.com/br/app/melhor-hor%C3%A1rio/id6808065094)
-- **Para o negócio:** [Android](https://play.google.com/store/apps/details?id=business.melhorhorario.com) · [iOS](https://apps.apple.com/br/app/melhor-hor%C3%A1rio-business/id6828490204)
-
-## Para clientes
-
-### Infradesk
-
-Aplicativo de service desk que desenvolvo em equipe: chamados com painel kanban, aprovação de despesas, gestão de ativos e chat interno. Feito com React Native, Expo e TypeScript.
-
-[Android](https://play.google.com/store/apps/details?id=app.infradesk) · [iOS](https://apps.apple.com/br/app/infradesk/id1516108747)
+- **Melhor Horário:** [Android](https://play.google.com/store/apps/details?id=app.melhorhorario.com) · [iOS](https://apps.apple.com/br/app/melhor-hor%C3%A1rio/id6808065094)
+- **Melhor Horário Business:** [Android](https://play.google.com/store/apps/details?id=business.melhorhorario.com) · [iOS](https://apps.apple.com/br/app/melhor-hor%C3%A1rio-business/id6828490204)
+- **Infradesk:** [Android](https://play.google.com/store/apps/details?id=app.infradesk) · [iOS](https://apps.apple.com/br/app/infradesk/id1516108747)
 
 ## Código aberto para ler
 
