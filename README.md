@@ -2,7 +2,7 @@
 
 Engenheiro de software em Guararapes, SP. Crio produtos web e mobile de ponta a ponta, da API ao aplicativo, quase sempre com **TypeScript, Node.js, React e React Native**.
 
-Desenvolvo SaaS e aplicativos sou criador da [MWPSoftware](https://mwps.com.br).
+Desenvolvo SaaS e aplicativos e sou o criador da [MWPSoftware](https://mwps.com.br).
 
 [Site](https://mwps.com.br) · [LinkedIn](https://www.linkedin.com/in/maicon-w-passos-044a91156/)
 
@@ -16,6 +16,11 @@ O código destes é privado, mas dá para usar todos.
 | [**meucarro.app**](https://meucarro.app) | Controle de gastos e upgrades do carro, com valor estimado a partir da FIPE e anúncio de venda | Astro, React, React Native, Prisma, Three.js |
 | [**Gabis**](https://gabis.app) | Acompanhamento de séries, com sugestões do que assistir por IA | Astro, React, React Native, MongoDB, Redis |
 | [**Security Pass**](https://securitypass.com.br) | Cofre de senhas com 2FA e extensão para o Chrome | Astro, React, Prisma, MongoDB |
+
+Apps do Melhor Horário:
+
+- **Para quem agenda:** [Android](https://play.google.com/store/apps/details?id=app.melhorhorario.com) · [iOS](https://apps.apple.com/br/app/melhor-hor%C3%A1rio/id6808065094)
+- **Para o negócio:** [Android](https://play.google.com/store/apps/details?id=business.melhorhorario.com) · [iOS](https://apps.apple.com/br/app/melhor-hor%C3%A1rio-business/id6828490204)
 
 ## Para clientes
 
