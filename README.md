@@ -17,6 +17,14 @@ O código destes é privado, mas dá para usar todos.
 | [**Gabis**](https://gabis.app) | Acompanhamento de séries, com sugestões do que assistir por IA | Astro, React, React Native, MongoDB, Redis |
 | [**Security Pass**](https://securitypass.com.br) | Cofre de senhas com 2FA e extensão para o Chrome | Astro, React, Prisma, MongoDB |
 
+## Para clientes
+
+### Infradesk
+
+Aplicativo de service desk que desenvolvo em equipe: chamados com painel kanban, aprovação de despesas, gestão de ativos e chat interno. Feito com React Native, Expo e TypeScript.
+
+[Android](https://play.google.com/store/apps/details?id=app.infradesk) · [iOS](https://apps.apple.com/br/app/infradesk/id1516108747)
+
 ## Código aberto para ler
 
 ### [Catálogo de produtos](https://github.com/MaiconWPassos/catalogo)
