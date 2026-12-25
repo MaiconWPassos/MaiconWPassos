@@ -4,6 +4,8 @@ Engenheiro de software em Guararapes, SP. Crio produtos web e mobile de ponta a 
 
 Desenvolvo SaaS e aplicativos e sou o criador da [MWPSoftware](https://mwps.com.br).
 
+Também ajudo na concepção dos produtos, atuando como **arquiteto geral da solução, em produto e tecnologia**.
+
 [Site](https://mwps.com.br) · [LinkedIn](https://www.linkedin.com/in/maicon-w-passos-044a91156/)
 
 ## Produtos no ar
@@ -33,6 +35,10 @@ Um sistema pequeno, levado até o cluster, para estudar cache-aside com Redis e 
 - [**catalogo-api**](https://github.com/MaiconWPassos/catalogo-api): Express e TypeScript, com o domínio isolado de framework e banco. Os testes falham se a cobertura cair abaixo de 100%.
 - [**catalogo-web**](https://github.com/MaiconWPassos/catalogo-web): Astro com SSR e React. A tela mostra se a resposta veio do Redis ou do Postgres.
 - [**catalogo-infra-k8s**](https://github.com/MaiconWPassos/catalogo-infra-k8s): Kubernetes, Envoy Gateway e deploy por GitOps com Argo CD.
+
+### [Maicar](https://github.com/MaiconWPassos/maicar)
+
+Protótipo de um serviço para guardar documentos sensíveis sem deixar nenhum arquivo público, feito para um desafio técnico de arquitetura com uma empresa fictícia. API em Laravel, worker em Python e React, com links que expiram, antivírus, marca d'água e auditoria de acessos. O README explica as decisões e o caminho até a produção.
 
 ### [Pulse FX](https://github.com/MaiconWPassos/pulse-fx)
 
